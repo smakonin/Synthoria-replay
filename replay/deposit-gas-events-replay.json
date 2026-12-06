@@ -1,0 +1,343 @@
+{
+  "source": "Per-home gas-events.csv outputs of the completed stratified replay",
+  "files_checked": 56,
+  "events": 485605,
+  "files": {
+    "house01-gas-events.csv": {
+      "events": 7835,
+      "generated_sha256": "fc8d1ce72157497f9962ae1e0768609b105d9c054001bd541f221b2b13483386",
+      "deposit_sha256": "fc8d1ce72157497f9962ae1e0768609b105d9c054001bd541f221b2b13483386",
+      "inventory_sha256": "fc8d1ce72157497f9962ae1e0768609b105d9c054001bd541f221b2b13483386"
+    },
+    "house02-gas-events.csv": {
+      "events": 13332,
+      "generated_sha256": "278b5a3c21f3894e4fab96e180192f8303815f28e1895d3db256365f80ebdbee",
+      "deposit_sha256": "278b5a3c21f3894e4fab96e180192f8303815f28e1895d3db256365f80ebdbee",
+      "inventory_sha256": "278b5a3c21f3894e4fab96e180192f8303815f28e1895d3db256365f80ebdbee"
+    },
+    "house03-gas-events.csv": {
+      "events": 10881,
+      "generated_sha256": "7397b52966d9cb19c777bf59a26552ba52e6876bf68e46c15db5d8c2023fadab",
+      "deposit_sha256": "7397b52966d9cb19c777bf59a26552ba52e6876bf68e46c15db5d8c2023fadab",
+      "inventory_sha256": "7397b52966d9cb19c777bf59a26552ba52e6876bf68e46c15db5d8c2023fadab"
+    },
+    "house04-gas-events.csv": {
+      "events": 11398,
+      "generated_sha256": "0fc54f2524188d210298673c05773dfe09de6f744514e2d8dfe1a642b3eeec10",
+      "deposit_sha256": "0fc54f2524188d210298673c05773dfe09de6f744514e2d8dfe1a642b3eeec10",
+      "inventory_sha256": "0fc54f2524188d210298673c05773dfe09de6f744514e2d8dfe1a642b3eeec10"
+    },
+    "house05-gas-events.csv": {
+      "events": 10254,
+      "generated_sha256": "46933a8b8f6ce7cddc1e13a4d5940f4ca31a89b6c6d2f659fe53167bff7f6fb0",
+      "deposit_sha256": "46933a8b8f6ce7cddc1e13a4d5940f4ca31a89b6c6d2f659fe53167bff7f6fb0",
+      "inventory_sha256": "46933a8b8f6ce7cddc1e13a4d5940f4ca31a89b6c6d2f659fe53167bff7f6fb0"
+    },
+    "house06-gas-events.csv": {
+      "events": 5536,
+      "generated_sha256": "8a11f1e3789bf499694db1aa79250bd5a13e32246b81c6f67c7ab75d4b4b5bd7",
+      "deposit_sha256": "8a11f1e3789bf499694db1aa79250bd5a13e32246b81c6f67c7ab75d4b4b5bd7",
+      "inventory_sha256": "8a11f1e3789bf499694db1aa79250bd5a13e32246b81c6f67c7ab75d4b4b5bd7"
+    },
+    "house07-gas-events.csv": {
+      "events": 8701,
+      "generated_sha256": "ba256cc42002ef776ffada5e498a76774b91bdaa472ca5d2e52fc67904ed5d84",
+      "deposit_sha256": "ba256cc42002ef776ffada5e498a76774b91bdaa472ca5d2e52fc67904ed5d84",
+      "inventory_sha256": "ba256cc42002ef776ffada5e498a76774b91bdaa472ca5d2e52fc67904ed5d84"
+    },
+    "house08-gas-events.csv": {
+      "events": 10095,
+      "generated_sha256": "1405b5c50cb97e159bfc4ee1f5d1dda96e9947efaa5d3144417253d247a84937",
+      "deposit_sha256": "1405b5c50cb97e159bfc4ee1f5d1dda96e9947efaa5d3144417253d247a84937",
+      "inventory_sha256": "1405b5c50cb97e159bfc4ee1f5d1dda96e9947efaa5d3144417253d247a84937"
+    },
+    "house09-gas-events.csv": {
+      "events": 15436,
+      "generated_sha256": "5a5a29fe384111b72778c7512235997fa144ffcaba2ad0c7ef31f28103123471",
+      "deposit_sha256": "5a5a29fe384111b72778c7512235997fa144ffcaba2ad0c7ef31f28103123471",
+      "inventory_sha256": "5a5a29fe384111b72778c7512235997fa144ffcaba2ad0c7ef31f28103123471"
+    },
+    "house10-gas-events.csv": {
+      "events": 9600,
+      "generated_sha256": "998beb8ebd8188d90752bf9d1ee155c23e30a3876072f05ebade092e4cb6a4ea",
+      "deposit_sha256": "998beb8ebd8188d90752bf9d1ee155c23e30a3876072f05ebade092e4cb6a4ea",
+      "inventory_sha256": "998beb8ebd8188d90752bf9d1ee155c23e30a3876072f05ebade092e4cb6a4ea"
+    },
+    "house11-gas-events.csv": {
+      "events": 9136,
+      "generated_sha256": "551502f4f76f52ed5a8f06f4886e725d71389af4e786868a8b088eed01994db5",
+      "deposit_sha256": "551502f4f76f52ed5a8f06f4886e725d71389af4e786868a8b088eed01994db5",
+      "inventory_sha256": "551502f4f76f52ed5a8f06f4886e725d71389af4e786868a8b088eed01994db5"
+    },
+    "house12-gas-events.csv": {
+      "events": 7249,
+      "generated_sha256": "2472cc47dd2b927d4a2a59f315fc8c5a201f18ed8c2ff1cfa0cb9cf7addb79ef",
+      "deposit_sha256": "2472cc47dd2b927d4a2a59f315fc8c5a201f18ed8c2ff1cfa0cb9cf7addb79ef",
+      "inventory_sha256": "2472cc47dd2b927d4a2a59f315fc8c5a201f18ed8c2ff1cfa0cb9cf7addb79ef"
+    },
+    "house13-gas-events.csv": {
+      "events": 8494,
+      "generated_sha256": "19b1e4c8f36eaa2f9037a1e8c1d7a57b2f0f364056ca665bd8c4137533cf7e7c",
+      "deposit_sha256": "19b1e4c8f36eaa2f9037a1e8c1d7a57b2f0f364056ca665bd8c4137533cf7e7c",
+      "inventory_sha256": "19b1e4c8f36eaa2f9037a1e8c1d7a57b2f0f364056ca665bd8c4137533cf7e7c"
+    },
+    "house14-gas-events.csv": {
+      "events": 8046,
+      "generated_sha256": "4b5347d25a72ee5e265045d12d4bf71ca3ac8c1700da1473d56e17726259c34e",
+      "deposit_sha256": "4b5347d25a72ee5e265045d12d4bf71ca3ac8c1700da1473d56e17726259c34e",
+      "inventory_sha256": "4b5347d25a72ee5e265045d12d4bf71ca3ac8c1700da1473d56e17726259c34e"
+    },
+    "house15-gas-events.csv": {
+      "events": 9092,
+      "generated_sha256": "3c65daa9032825da954833390de4933a7b596ccf87df3b11792ab116da862d50",
+      "deposit_sha256": "3c65daa9032825da954833390de4933a7b596ccf87df3b11792ab116da862d50",
+      "inventory_sha256": "3c65daa9032825da954833390de4933a7b596ccf87df3b11792ab116da862d50"
+    },
+    "house16-gas-events.csv": {
+      "events": 5662,
+      "generated_sha256": "72b117bf8df382c20886df84ec8bb5fb60f9db972f4e3b0ca21747252708d4fe",
+      "deposit_sha256": "72b117bf8df382c20886df84ec8bb5fb60f9db972f4e3b0ca21747252708d4fe",
+      "inventory_sha256": "72b117bf8df382c20886df84ec8bb5fb60f9db972f4e3b0ca21747252708d4fe"
+    },
+    "house17-gas-events.csv": {
+      "events": 6120,
+      "generated_sha256": "131216a3f355a78f23925334e95887264b03c748464c944734cff82f0df5edd1",
+      "deposit_sha256": "131216a3f355a78f23925334e95887264b03c748464c944734cff82f0df5edd1",
+      "inventory_sha256": "131216a3f355a78f23925334e95887264b03c748464c944734cff82f0df5edd1"
+    },
+    "house18-gas-events.csv": {
+      "events": 9251,
+      "generated_sha256": "851b3816107608eda6e9ee7fa82e1968742522c6a806a9fea1da402fa8e7f68b",
+      "deposit_sha256": "851b3816107608eda6e9ee7fa82e1968742522c6a806a9fea1da402fa8e7f68b",
+      "inventory_sha256": "851b3816107608eda6e9ee7fa82e1968742522c6a806a9fea1da402fa8e7f68b"
+    },
+    "house19-gas-events.csv": {
+      "events": 7632,
+      "generated_sha256": "b4bddcc9e513c3f837917590868cd8ede3ebc303cca36b347e50138ab9dd036b",
+      "deposit_sha256": "b4bddcc9e513c3f837917590868cd8ede3ebc303cca36b347e50138ab9dd036b",
+      "inventory_sha256": "b4bddcc9e513c3f837917590868cd8ede3ebc303cca36b347e50138ab9dd036b"
+    },
+    "house20-gas-events.csv": {
+      "events": 8233,
+      "generated_sha256": "69e389e5cd89e37e33fbb84363759489b553af92a0119fcf16be1bd693a16efb",
+      "deposit_sha256": "69e389e5cd89e37e33fbb84363759489b553af92a0119fcf16be1bd693a16efb",
+      "inventory_sha256": "69e389e5cd89e37e33fbb84363759489b553af92a0119fcf16be1bd693a16efb"
+    },
+    "house21-gas-events.csv": {
+      "events": 7349,
+      "generated_sha256": "d7d6ce645a899c6e96c667b8aafd32fcc820826f32c67259ecaa30930c1d6849",
+      "deposit_sha256": "d7d6ce645a899c6e96c667b8aafd32fcc820826f32c67259ecaa30930c1d6849",
+      "inventory_sha256": "d7d6ce645a899c6e96c667b8aafd32fcc820826f32c67259ecaa30930c1d6849"
+    },
+    "house22-gas-events.csv": {
+      "events": 6746,
+      "generated_sha256": "3011b8574aefc82e4400e5a987b49d569293762393f2246793d0df96a62e8053",
+      "deposit_sha256": "3011b8574aefc82e4400e5a987b49d569293762393f2246793d0df96a62e8053",
+      "inventory_sha256": "3011b8574aefc82e4400e5a987b49d569293762393f2246793d0df96a62e8053"
+    },
+    "house23-gas-events.csv": {
+      "events": 10976,
+      "generated_sha256": "969a087589dd20c428936882e5f97abc5d2a8c175106768c280bacf085c3a7d2",
+      "deposit_sha256": "969a087589dd20c428936882e5f97abc5d2a8c175106768c280bacf085c3a7d2",
+      "inventory_sha256": "969a087589dd20c428936882e5f97abc5d2a8c175106768c280bacf085c3a7d2"
+    },
+    "house24-gas-events.csv": {
+      "events": 8445,
+      "generated_sha256": "108154325e07cbc48eadf963f06bcf435b5d09755b2f469fb4572edc2df47181",
+      "deposit_sha256": "108154325e07cbc48eadf963f06bcf435b5d09755b2f469fb4572edc2df47181",
+      "inventory_sha256": "108154325e07cbc48eadf963f06bcf435b5d09755b2f469fb4572edc2df47181"
+    },
+    "house25-gas-events.csv": {
+      "events": 8806,
+      "generated_sha256": "23a9308a43be60af03d11fad76b24dd14cf94eccc886d6e283ab7ed3459301cb",
+      "deposit_sha256": "23a9308a43be60af03d11fad76b24dd14cf94eccc886d6e283ab7ed3459301cb",
+      "inventory_sha256": "23a9308a43be60af03d11fad76b24dd14cf94eccc886d6e283ab7ed3459301cb"
+    },
+    "house26-gas-events.csv": {
+      "events": 5661,
+      "generated_sha256": "f567a4236469c46abbb7bec0e2460745cbe6d3735a9a0ddaf5544c3de416ded5",
+      "deposit_sha256": "f567a4236469c46abbb7bec0e2460745cbe6d3735a9a0ddaf5544c3de416ded5",
+      "inventory_sha256": "f567a4236469c46abbb7bec0e2460745cbe6d3735a9a0ddaf5544c3de416ded5"
+    },
+    "house27-gas-events.csv": {
+      "events": 6988,
+      "generated_sha256": "aeb3c28f80ff6b12e1f36dad364c098d9127dfe2759d360a5ccdb29e845271ed",
+      "deposit_sha256": "aeb3c28f80ff6b12e1f36dad364c098d9127dfe2759d360a5ccdb29e845271ed",
+      "inventory_sha256": "aeb3c28f80ff6b12e1f36dad364c098d9127dfe2759d360a5ccdb29e845271ed"
+    },
+    "house28-gas-events.csv": {
+      "events": 18650,
+      "generated_sha256": "5ce998fcec4f2a6db866bbb9c219c9b5daab598e4e9643ac9c9e30de5f353181",
+      "deposit_sha256": "5ce998fcec4f2a6db866bbb9c219c9b5daab598e4e9643ac9c9e30de5f353181",
+      "inventory_sha256": "5ce998fcec4f2a6db866bbb9c219c9b5daab598e4e9643ac9c9e30de5f353181"
+    },
+    "house29-gas-events.csv": {
+      "events": 7949,
+      "generated_sha256": "d7d6a444feb0e71d7ab46266ea274946c7c2f6420a002fb97199d44bddc5a452",
+      "deposit_sha256": "d7d6a444feb0e71d7ab46266ea274946c7c2f6420a002fb97199d44bddc5a452",
+      "inventory_sha256": "d7d6a444feb0e71d7ab46266ea274946c7c2f6420a002fb97199d44bddc5a452"
+    },
+    "house30-gas-events.csv": {
+      "events": 17149,
+      "generated_sha256": "c1c8eaa0df4f8aafccb8bc7e836528a8d23bcd242756f28cd4ec734480ed5410",
+      "deposit_sha256": "c1c8eaa0df4f8aafccb8bc7e836528a8d23bcd242756f28cd4ec734480ed5410",
+      "inventory_sha256": "c1c8eaa0df4f8aafccb8bc7e836528a8d23bcd242756f28cd4ec734480ed5410"
+    },
+    "house31-gas-events.csv": {
+      "events": 10839,
+      "generated_sha256": "51ec960803c15719fcb56a709122bc7604dfec996e47f902eb7e3b1e206d53c0",
+      "deposit_sha256": "51ec960803c15719fcb56a709122bc7604dfec996e47f902eb7e3b1e206d53c0",
+      "inventory_sha256": "51ec960803c15719fcb56a709122bc7604dfec996e47f902eb7e3b1e206d53c0"
+    },
+    "house32-gas-events.csv": {
+      "events": 10307,
+      "generated_sha256": "84bfaef10e3cda621d907633564dfe569cfc203cba0161f0b50c8cc127434be4",
+      "deposit_sha256": "84bfaef10e3cda621d907633564dfe569cfc203cba0161f0b50c8cc127434be4",
+      "inventory_sha256": "84bfaef10e3cda621d907633564dfe569cfc203cba0161f0b50c8cc127434be4"
+    },
+    "house33-gas-events.csv": {
+      "events": 6677,
+      "generated_sha256": "cac2dbb31b565210b7e83f3919b2d1a6112c973644a474fe0b9c0aebadd50e50",
+      "deposit_sha256": "cac2dbb31b565210b7e83f3919b2d1a6112c973644a474fe0b9c0aebadd50e50",
+      "inventory_sha256": "cac2dbb31b565210b7e83f3919b2d1a6112c973644a474fe0b9c0aebadd50e50"
+    },
+    "house34-gas-events.csv": {
+      "events": 5488,
+      "generated_sha256": "3170e88b2c3e167065f1c8db3c2386f7b25e82dc63d2380883d62e25807c9060",
+      "deposit_sha256": "3170e88b2c3e167065f1c8db3c2386f7b25e82dc63d2380883d62e25807c9060",
+      "inventory_sha256": "3170e88b2c3e167065f1c8db3c2386f7b25e82dc63d2380883d62e25807c9060"
+    },
+    "house35-gas-events.csv": {
+      "events": 5395,
+      "generated_sha256": "be27ddb6104ba5a43b78b68e45b3af1c72829ae77845aa71c743a13e9516f0ff",
+      "deposit_sha256": "be27ddb6104ba5a43b78b68e45b3af1c72829ae77845aa71c743a13e9516f0ff",
+      "inventory_sha256": "be27ddb6104ba5a43b78b68e45b3af1c72829ae77845aa71c743a13e9516f0ff"
+    },
+    "house36-gas-events.csv": {
+      "events": 9656,
+      "generated_sha256": "856de50f0deecc9d9bc09aadbe1740e51010a19f86b9d49a9b8603928ec85dc2",
+      "deposit_sha256": "856de50f0deecc9d9bc09aadbe1740e51010a19f86b9d49a9b8603928ec85dc2",
+      "inventory_sha256": "856de50f0deecc9d9bc09aadbe1740e51010a19f86b9d49a9b8603928ec85dc2"
+    },
+    "house37-gas-events.csv": {
+      "events": 14899,
+      "generated_sha256": "adf56022233657621e6aaeefcddf3c7045c7199324228205e82d913a1958c0dc",
+      "deposit_sha256": "adf56022233657621e6aaeefcddf3c7045c7199324228205e82d913a1958c0dc",
+      "inventory_sha256": "adf56022233657621e6aaeefcddf3c7045c7199324228205e82d913a1958c0dc"
+    },
+    "house38-gas-events.csv": {
+      "events": 7790,
+      "generated_sha256": "e8eee7118dd103cca9919470b0932409f31d07254597ea1865fa66f33e1c3b5b",
+      "deposit_sha256": "e8eee7118dd103cca9919470b0932409f31d07254597ea1865fa66f33e1c3b5b",
+      "inventory_sha256": "e8eee7118dd103cca9919470b0932409f31d07254597ea1865fa66f33e1c3b5b"
+    },
+    "house39-gas-events.csv": {
+      "events": 5394,
+      "generated_sha256": "a352b1376c85b15679157e3554ecab4b09143bd77cf625c109251920aed4b653",
+      "deposit_sha256": "a352b1376c85b15679157e3554ecab4b09143bd77cf625c109251920aed4b653",
+      "inventory_sha256": "a352b1376c85b15679157e3554ecab4b09143bd77cf625c109251920aed4b653"
+    },
+    "house40-gas-events.csv": {
+      "events": 5568,
+      "generated_sha256": "fdb09120a561499e0f561f066044914ad8573b717a5012812fd7eb4b187cb3b6",
+      "deposit_sha256": "fdb09120a561499e0f561f066044914ad8573b717a5012812fd7eb4b187cb3b6",
+      "inventory_sha256": "fdb09120a561499e0f561f066044914ad8573b717a5012812fd7eb4b187cb3b6"
+    },
+    "house41-gas-events.csv": {
+      "events": 5652,
+      "generated_sha256": "d5ce9d1df795ecec3faa33b9eb80468819850924ec7b8e65dc7fd8278e50265f",
+      "deposit_sha256": "d5ce9d1df795ecec3faa33b9eb80468819850924ec7b8e65dc7fd8278e50265f",
+      "inventory_sha256": "d5ce9d1df795ecec3faa33b9eb80468819850924ec7b8e65dc7fd8278e50265f"
+    },
+    "house42-gas-events.csv": {
+      "events": 6020,
+      "generated_sha256": "834e48699a27a4c36a88d856d2161b62ed0675b1e189e078df82afdbd1d3d5a4",
+      "deposit_sha256": "834e48699a27a4c36a88d856d2161b62ed0675b1e189e078df82afdbd1d3d5a4",
+      "inventory_sha256": "834e48699a27a4c36a88d856d2161b62ed0675b1e189e078df82afdbd1d3d5a4"
+    },
+    "house43-gas-events.csv": {
+      "events": 9138,
+      "generated_sha256": "5c5ed7e9ea83d9b1a282d05be2472efb454a4de811ed906edbaafab8aaaa9528",
+      "deposit_sha256": "5c5ed7e9ea83d9b1a282d05be2472efb454a4de811ed906edbaafab8aaaa9528",
+      "inventory_sha256": "5c5ed7e9ea83d9b1a282d05be2472efb454a4de811ed906edbaafab8aaaa9528"
+    },
+    "house44-gas-events.csv": {
+      "events": 5464,
+      "generated_sha256": "af9dd93e8a92a72ca380663eb6a5b81574a901b5b7d167546512d858c361be10",
+      "deposit_sha256": "af9dd93e8a92a72ca380663eb6a5b81574a901b5b7d167546512d858c361be10",
+      "inventory_sha256": "af9dd93e8a92a72ca380663eb6a5b81574a901b5b7d167546512d858c361be10"
+    },
+    "house45-gas-events.csv": {
+      "events": 5622,
+      "generated_sha256": "3b67664ead193857857c7b8b9b16fd9454afd45d2d48a0592517a6aab636cb50",
+      "deposit_sha256": "3b67664ead193857857c7b8b9b16fd9454afd45d2d48a0592517a6aab636cb50",
+      "inventory_sha256": "3b67664ead193857857c7b8b9b16fd9454afd45d2d48a0592517a6aab636cb50"
+    },
+    "house46-gas-events.csv": {
+      "events": 8628,
+      "generated_sha256": "273922f3e7b25f04045e5307b5c2992268379529e1cddd799325dd5c2d37222b",
+      "deposit_sha256": "273922f3e7b25f04045e5307b5c2992268379529e1cddd799325dd5c2d37222b",
+      "inventory_sha256": "273922f3e7b25f04045e5307b5c2992268379529e1cddd799325dd5c2d37222b"
+    },
+    "house47-gas-events.csv": {
+      "events": 7251,
+      "generated_sha256": "6af52ef67d5bfdb9de964662a67e23949f453cd3ec4a5b5f0e239c5e0846b13a",
+      "deposit_sha256": "6af52ef67d5bfdb9de964662a67e23949f453cd3ec4a5b5f0e239c5e0846b13a",
+      "inventory_sha256": "6af52ef67d5bfdb9de964662a67e23949f453cd3ec4a5b5f0e239c5e0846b13a"
+    },
+    "house48-gas-events.csv": {
+      "events": 8690,
+      "generated_sha256": "b08e58c3e1caeb173276d1f4434d516330bd7f46c2e55f44f91176a45cc1c5a7",
+      "deposit_sha256": "b08e58c3e1caeb173276d1f4434d516330bd7f46c2e55f44f91176a45cc1c5a7",
+      "inventory_sha256": "b08e58c3e1caeb173276d1f4434d516330bd7f46c2e55f44f91176a45cc1c5a7"
+    },
+    "house49-gas-events.csv": {
+      "events": 4987,
+      "generated_sha256": "fac2b85e56202c94e328148791b7757d3df75a03a2a4e1866eb8e5b2b6c10125",
+      "deposit_sha256": "fac2b85e56202c94e328148791b7757d3df75a03a2a4e1866eb8e5b2b6c10125",
+      "inventory_sha256": "fac2b85e56202c94e328148791b7757d3df75a03a2a4e1866eb8e5b2b6c10125"
+    },
+    "house50-gas-events.csv": {
+      "events": 6521,
+      "generated_sha256": "ff05810f8c8f6784a371f7e2645344272cd3a1212ec50dea7f3f03419fac2580",
+      "deposit_sha256": "ff05810f8c8f6784a371f7e2645344272cd3a1212ec50dea7f3f03419fac2580",
+      "inventory_sha256": "ff05810f8c8f6784a371f7e2645344272cd3a1212ec50dea7f3f03419fac2580"
+    },
+    "house51-gas-events.csv": {
+      "events": 12985,
+      "generated_sha256": "5be12e1e34c052ad4282b1644a44a1479608ad8fb23dfa32173c9ffd9d4d840d",
+      "deposit_sha256": "5be12e1e34c052ad4282b1644a44a1479608ad8fb23dfa32173c9ffd9d4d840d",
+      "inventory_sha256": "5be12e1e34c052ad4282b1644a44a1479608ad8fb23dfa32173c9ffd9d4d840d"
+    },
+    "house52-gas-events.csv": {
+      "events": 5951,
+      "generated_sha256": "a674135944ec0f8f28f8d68b2c7b67d89bae1e58062a1040b44899e1e3ae5ca3",
+      "deposit_sha256": "a674135944ec0f8f28f8d68b2c7b67d89bae1e58062a1040b44899e1e3ae5ca3",
+      "inventory_sha256": "a674135944ec0f8f28f8d68b2c7b67d89bae1e58062a1040b44899e1e3ae5ca3"
+    },
+    "house53-gas-events.csv": {
+      "events": 6467,
+      "generated_sha256": "6b3aa57e6236a2f79b880a245413da91c591729a2e6259aefd68c2b101a45419",
+      "deposit_sha256": "6b3aa57e6236a2f79b880a245413da91c591729a2e6259aefd68c2b101a45419",
+      "inventory_sha256": "6b3aa57e6236a2f79b880a245413da91c591729a2e6259aefd68c2b101a45419"
+    },
+    "house54-gas-events.csv": {
+      "events": 5595,
+      "generated_sha256": "fdd1683510e371cf0ae343f67cf7abb451c3531e9697e2bcde0e4ac2c17de7c0",
+      "deposit_sha256": "fdd1683510e371cf0ae343f67cf7abb451c3531e9697e2bcde0e4ac2c17de7c0",
+      "inventory_sha256": "fdd1683510e371cf0ae343f67cf7abb451c3531e9697e2bcde0e4ac2c17de7c0"
+    },
+    "house55-gas-events.csv": {
+      "events": 5707,
+      "generated_sha256": "3227a73794e05d036c03a8d104657d64342f4ce2ec0c9214e5493d0363bc3bed",
+      "deposit_sha256": "3227a73794e05d036c03a8d104657d64342f4ce2ec0c9214e5493d0363bc3bed",
+      "inventory_sha256": "3227a73794e05d036c03a8d104657d64342f4ce2ec0c9214e5493d0363bc3bed"
+    },
+    "house56-gas-events.csv": {
+      "events": 18212,
+      "generated_sha256": "195f10530169f77e6afcaf152374d002d18cdd627eca43b098a4ebe798b5abee",
+      "deposit_sha256": "195f10530169f77e6afcaf152374d002d18cdd627eca43b098a4ebe798b5abee",
+      "inventory_sha256": "195f10530169f77e6afcaf152374d002d18cdd627eca43b098a4ebe798b5abee"
+    }
+  }
+}

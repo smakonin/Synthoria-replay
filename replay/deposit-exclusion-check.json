@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-06T15:42:04.135554+00:00",
+  "repository": "smakonin/Synthoria",
+  "main_commit": "048c94a7b676cb1d9176cc7be099f3fa6efd860501f2151a630350044aa21d57",
+  "private_reference_commit": "a5b1ce41d50fe01d294ad580da2cd67807f0ade6",
+  "private_records": 7,
+  "additional_reference_files": 8,
+  "github_allowed_paths_verified": [
+    "internal/provenance/faux-mill/source-block-assignments.csv",
+    "internal/provenance/grasshoppers/station-donor-days.csv",
+    "internal/provenance/weather/pv-warmup-2014-12-snowfall.csv",
+    "internal/validation/ccid/intake-operations-annual.csv",
+    "internal/validation/faux-mill/faux-mill-quarter-hour.csv",
+    "internal/validation/households/bath-scheduling/household-bath-scheduling.csv",
+    "internal/validation/watershed/gap-estimates.csv"
+  ],
+  "github_policy": "Reference CSVs allowed only at exact internal/ paths with matching hashes; deposit and release assets have no exceptions.",
+  "scope": "Basenames, review aliases and exact SHA-256 matches; staged files, HDF5 release records, workbook members, reachable branch/tag history and GitHub release assets.",
+  "reachable_commits": 5,
+  "releases": 3,
+  "assets": [
+    {
+      "name": "synthoria-nilmtk-builder-v1.0.0.zip",
+      "digest": "sha256:afad7b617a6d1122516afffc5eed75cd2150dc224ac4d75698a3485805d015c5"
+    },
+    {
+      "name": "fixed_window.npz",
+      "digest": "sha256:9c88cc5af2c938fc04ff4fb46501a11d09cf64f2ae260ab34bc5753e2e061141"
+    },
+    {
+      "name": "new-gan-whole-cycle-seed7.pt",
+      "digest": "sha256:1bfe4624355d7178e3fe522d145cf879573e8c26852ed0a30e4edb00a660b373"
+    },
+    {
+      "name": "whole_cycle.npz",
+      "digest": "sha256:eb8990b9485e055620d05ade6ce4f8997f9e69ea4f7e5832fca887af89aa1a90"
+    },
+    {
+      "name": "freezer-cycles.npz",
+      "digest": "sha256:94593d53ee96ba65f0b5d9749a7bbbf3d910a04151ee6560577156dd0d7db836"
+    }
+  ],
+  "deposit_inventory_sha256": "765b5efdbdc0f86d83f24dac78615a223cc5df6de1a9554ca89beff0477a2d05",
+  "inventory_entries": 478,
+  "gas_logs_verified": 56,
+  "gas_events": 485605,
+  "findings": []
+}
