@@ -31,7 +31,7 @@ PROJECT=/absolute/path/to/synthoria.township
 python replay/check_deposit_exclusions.py --project "$PROJECT" --receipt ./submission-exclusions-new.json
 ```
 
-Choose a fresh receipt filename. A successful run exits with status zero and records `status: passed`. The checker compares filenames, review aliases and exact file hashes in the staged deposit, reachable branch and tag history, and GitHub release assets. The seven reference CSVs are permitted only at their matching paths and hashes under `provenance/` and `validation/` in Git. The historical [recorded exclusion receipt](replay/deposit-exclusion-check.json) identifies the audited revision and deposit inventory digest.
+Choose a fresh receipt filename. A successful run exits with status zero and records `status: passed`. The checker compares filenames, review aliases and exact file hashes in the staged deposit, reachable branch and tag history, and GitHub release assets. The seven reference CSVs are permitted only at their matching paths and hashes under `provenance/` and `validation/` in Git. The [recorded exclusion receipt](replay/deposit-exclusion-check.json) identifies the audited revision and deposit inventory digest.
 
 ## Build the deposit electricity archive
 
