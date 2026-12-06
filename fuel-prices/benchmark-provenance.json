@@ -1,0 +1,45 @@
+{
+  "source": "Statistics Canada, Monthly average retail prices for gasoline and fuel oil, by geography, Table 18-10-0001-01",
+  "reference_period": "2015-01 through 2017-12",
+  "retrieved_on": "2026-12-06",
+  "table_doi": "10.25318/1810000101-eng",
+  "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100001-eng.zip",
+  "download_sha256": "c6cb8f7bb77e1ee73dc5ed76d05695deb262d0c23e0cbb6d331ad86dff0d9ff2",
+  "source_member": "18100001.csv",
+  "geography": "Vancouver, British Columbia",
+  "series": {
+    "v735088": "Regular unleaded gasoline at self service filling stations",
+    "v735140": "Diesel fuel at self service filling stations"
+  },
+  "units": "Canadian cents per litre",
+  "extract": {
+    "filename": "vancouver-monthly.csv",
+    "rows": 36,
+    "sha256": "043b8c5761941ee38a1f97fa0a8d0d7685617e94bd7e97efd269157da2d926d8"
+  },
+  "source_licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+  "source_credit": "Source: Statistics Canada, Table 18-10-0001-01, 2015–2017. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada.",
+  "statcan_adaptation_credit": "Adapted from Statistics Canada, Table 18-10-0001-01, 2015–2017. This does not constitute an endorsement by Statistics Canada of this product.",
+  "tax_references": [
+    {
+      "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2017.pdf#page=58",
+      "role": "Table 3.1 historical Vancouver and general motor-fuel tax rates"
+    },
+    {
+      "url": "https://bcbudget.gov.bc.ca/2015/bfp/2015_budget_and_fiscal_plan.pdf#page=114",
+      "role": "2015 baseline comparison and the 11 cents/L Vancouver difference"
+    },
+    {
+      "url": "https://natural-resources.canada.ca/sites/nrcan/files/energy/files/pdf/2015/2015AnnualReviewFinal.pdf#page=6",
+      "role": "Contemporaneous details on GST application and fuel levies"
+    }
+  ],
+  "tax_model": {
+    "vancouver_provincial_gasoline_cents_per_litre": "25.50",
+    "vancouver_provincial_diesel_cents_per_litre": "26.00",
+    "rest_of_bc_provincial_gasoline_cents_per_litre": "14.50",
+    "rest_of_bc_provincial_diesel_cents_per_litre": "15.00",
+    "gst_fraction": "0.05",
+    "pump_price_difference_cents_per_litre": "11.55"
+  }
+}
