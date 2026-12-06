@@ -30,8 +30,9 @@ def sha(path):
 def audit(root, scratch):
     deposit = root / 'final_final'
     private = scratch / 'internal'
-    run('git', 'clone', '--quiet', '--depth=1', '--branch', 'main',
+    run('git', 'clone', '--quiet', '--branch', 'main',
         'https://github.com/'+REPO+'.git', private)
+    run('git', '-C', private, 'checkout', '--quiet', 'a5b1ce41d50fe01d294ad580da2cd67807f0ade6')
     sources = sorted(p for folder in ('provenance', 'validation') for p in (private / folder).rglob('*.csv'))
     required = {'faux-mill-quarter-hour.csv', 'station-donor-days.csv', 'source-block-assignments.csv',
                 'pv-warmup-2014-12-snowfall.csv', 'gap-estimates.csv', 'household-bath-scheduling.csv',
