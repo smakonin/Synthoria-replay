@@ -1,0 +1,20 @@
+timestamp_utc,datetime_local,observation_date,measurement,estimate,unit,source,method
+2015-11-15T08:00:00Z,2015-11-15 00:00:00-08:00,2015-11-15,measured_daily_precipitation_mm,2.0,mm,Warfield RCS (1148705),warfield_rcs_same_day
+2015-11-19T08:00:00Z,2015-11-19 00:00:00-08:00,2015-11-19,measured_daily_precipitation_mm,0.0,mm,Warfield RCS (1148705),warfield_rcs_same_day
+2017-04-11T08:00:00Z,2017-04-11 00:00:00-08:00,2017-04-11,measured_daily_precipitation_mm,0.0,mm,Warfield RCS (1148705),warfield_rcs_same_day
+2017-11-07T08:00:00Z,2017-11-07 00:00:00-08:00,2017-11-07,measured_daily_precipitation_mm,0.0,mm,Warfield RCS (1148705),warfield_rcs_same_day
+2015-11-19T08:00:00Z,2015-11-19 00:00:00-08:00,2015-11-19,measured_daily_rainfall_mm,0.0,mm,Nelson Rixen Creek (114EMDM),nelson_rixen_creek_same_day
+2017-04-11T08:00:00Z,2017-04-11 00:00:00-08:00,2017-04-11,measured_daily_rainfall_mm,0.0,mm,Nelson Rixen Creek (114EMDM),nelson_rixen_creek_same_day
+2017-11-07T08:00:00Z,2017-11-07 00:00:00-08:00,2017-11-07,measured_daily_rainfall_mm,0.0,mm,Nelson Rixen Creek (114EMDM),nelson_rixen_creek_same_day
+2015-11-15T08:00:00Z,2015-11-15 00:00:00-08:00,2015-11-15,daily_minimum_air_temperature_c,1.6,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
+2015-11-15T08:00:00Z,2015-11-15 00:00:00-08:00,2015-11-15,daily_mean_air_temperature_c,6.5,°C,Nelson NE (1145442),nelson_ne_same_day
+2015-11-15T08:00:00Z,2015-11-15 00:00:00-08:00,2015-11-15,daily_maximum_air_temperature_c,10.5,°C,Castlegar BCHPA Dam (1141457),castlegar_bchpa_dam_same_day
+2015-11-19T08:00:00Z,2015-11-19 00:00:00-08:00,2015-11-19,daily_minimum_air_temperature_c,-1.8,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
+2015-11-19T08:00:00Z,2015-11-19 00:00:00-08:00,2015-11-19,daily_mean_air_temperature_c,1.3,°C,Nelson NE (1145442),nelson_ne_same_day
+2015-11-19T08:00:00Z,2015-11-19 00:00:00-08:00,2015-11-19,daily_maximum_air_temperature_c,4.5,°C,Castlegar BCHPA Dam (1141457),castlegar_bchpa_dam_same_day
+2017-04-11T08:00:00Z,2017-04-11 00:00:00-08:00,2017-04-11,daily_minimum_air_temperature_c,1.3,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
+2017-04-11T08:00:00Z,2017-04-11 00:00:00-08:00,2017-04-11,daily_mean_air_temperature_c,6.8,°C,Nelson NE (1145442),nelson_ne_same_day
+2017-04-11T08:00:00Z,2017-04-11 00:00:00-08:00,2017-04-11,daily_maximum_air_temperature_c,13.1,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
+2017-11-07T08:00:00Z,2017-11-07 00:00:00-08:00,2017-11-07,daily_minimum_air_temperature_c,-3.8,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
+2017-11-07T08:00:00Z,2017-11-07 00:00:00-08:00,2017-11-07,daily_mean_air_temperature_c,-0.8,°C,Nelson NE (1145442),nelson_ne_same_day
+2017-11-07T08:00:00Z,2017-11-07 00:00:00-08:00,2017-11-07,daily_maximum_air_temperature_c,0.2,°C,Castlegar A hourly (1141460),castlegar_hourly_24h
