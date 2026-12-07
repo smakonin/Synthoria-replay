@@ -1,0 +1,25 @@
+{
+  "home_id": "SYN-H05",
+  "district": "Hemlock",
+  "parcel_id": "PJ-P05B",
+  "home_point_coordinates": [
+    -117.53962454,
+    49.43962662
+  ],
+  "gas_account_id": "WG-SYN-H05",
+  "event_id": "SYN-H05-C02-2015-01-01-shower",
+  "event_start_utc": "1420174440",
+  "event_end_utc_exclusive": "2015-01-02T05:04:49.791721Z",
+  "overlapping_meter_minutes": 11,
+  "whole_home_water_heater_burner_input_during_overlapping_minutes_J": 5275282,
+  "service_period_start_utc": 1420099200,
+  "service_period_end_utc_exclusive": 1422777600,
+  "service_days": 31,
+  "meter_minutes": 44640,
+  "published_meter_total_J": 17854383733,
+  "billed_consumption_J": 17854390535,
+  "meter_minus_bill_J": -6802,
+  "whole_joule_rounding_allowance_including_bill_J": "22320.5",
+  "gas_bill_nominal_CAD": "203.88",
+  "interpretation": "The burner total is whole-home fuel during overlapping meter minutes, not fuel attributable exactly to the shower. Storage, delayed recovery, concurrent draws and partial-minute overlap prevent that attribution. Event and service-period ends are exclusive."
+}
