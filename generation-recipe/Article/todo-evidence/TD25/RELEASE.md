@@ -1,0 +1,26 @@
+# Synthoria generation recipe v1.0.0
+
+This is the staged release candidate for Synthoria's fixed-clock 2015–2017 generation recipe. The archive supplies the generation, packaging and verification source by stage, with SHA-256 manifests. The versioned NILMTK builder and worked examples are available separately in the [Synthoria-replay releases](https://github.com/smakonin/Synthoria-replay/releases).
+
+The recipe begins with authored township and household assignments. The workbook, GIS edits and facility design choices are frozen inputs. The code regenerates the records downstream from those inputs and the source profiles declared for each stage. The primary data are identified by [Harvard Dataverse DOI 10.7910/DVN/M99LRO](https://doi.org/10.7910/DVN/M99LRO). The companion electrical HDF5 is available on [Zenodo](https://doi.org/10.5281/zenodo.24896138).
+
+## Restore inputs and choose a replay boundary
+
+1. Extract the source archive into a new directory. Use `cd -P` to enter the physical directory before invoking the stage scripts. Verify its checksum and run `python3 Article/todo-evidence/TD25/check_candidate.py` from the extracted tree before adding inputs.
+2. Read `controlled-inputs.json`. Each row gives the replay scope, input name, byte count, SHA-256, role and access route. The historical input freezes document earlier product tests. Use the current adopted map in `Article/todo-evidence/TD23/adopted-utility-inputs.json` for the corrected H14/H44 utilities and billing references.
+3. Obtain the published model assets using the URLs and hashes in `Article/todo-evidence/TD23/model-assets.json`. Stage the downloaded archives with `Article/todo-evidence/TD23/stage_model_assets.py`. Request the remaining exact inputs or offline runtime bundles from Stephen Makonin (smakonin@sfu.ca). Specify the stage, file paths and SHA-256 values in the request. Controlled source data and runtime bundles are supplied only where the source terms permit. For downstream replay, request the approved boundary inputs when upstream measurements cannot be supplied.
+4. Preserve paths relative to the project root, verify input bytes against the index, and use a new output directory for each run. Some historical entry points expect the original local directory layout. Follow `Design/replay/portable-setup.md` to restore the pinned macOS arm64 environment or adapt the input paths before running. The archive includes no raw data, workbook, model weights or runtime binaries.
+
+## Generation order and comparisons
+
+| Stage | Replay boundary and entry points |
+|---|---|
+| Community, weather and geography | Start with the approved design workbook, placement, map and network geometry. Use `Design/castlegar_geomet.py`, the watershed builders and `Design/export_scenario_inputs.py` for prepared weather and schedules. Use the pre-existing authored geometry as the manual GIS boundary. |
+| Facility demand | Use `Sawmill/generate_faux_mill.py` and `Sawmill/align_fixed_clock.py` for the sawmill. Use `Gas Station/generate_minutes.py`, `align_fixed_facilities.py`, `fixed_quarter_hour_energy.py` and `generate_water_gas.py` for station and public EV records. The main mill and worker-allocation seeds are 20261204 and 20261205, respectively. Retail fuel prices use the [pinned public fuel generator and Vancouver benchmark](https://github.com/smakonin/Synthoria-replay/tree/80466ee83996e97083ee08903656f8da741bd51c/fuel-prices), separate from the earlier Kalibrate-based candidate. |
+| Households and residents | Use `Design/replay/rebuild_native.py` and the production household generator with the corrected workbook and schedules. Use the seed-7 appliance bank and production run seed 20261204. Then package household meters and run `Design/export_resident_products.py`. |
+| Water, gas and bills | Use the adopted stratified replay and billing entry points in `Design/replay`. Start from verified household states and events, temperature and parcel irrigation. Use the current source resolver for the adopted billing inputs and comparison references. Older mixed-tank results and the historical 328-file thermal snapshot are separate checks. |
+| Network and export | Run the chronological solver in `Substation/run_minute_simulation.py` with the released-home input option and fixed-clock facility profiles. Use the archive and normalization programs in `Design` for export. Compare signed energy, timestamps, record IDs and archive contents against the issued inventory. HDF5 container bytes can vary even when series values match. |
+
+The reference checks use macOS arm64, CPython 3.12.14, C11 and C++17. The exact archived package versions are in `Design/replay/bundle/archive-environment.txt`. The packager includes the upstream HLST licence and source notice. Third-party inputs retain their own terms.
+
+Release scope must be checked before publication. The source archive does not itself grant access to controlled inputs or establish permission to redistribute donor data. The candidate test covers manifest integrity, Python syntax, native compilation and selected replay checks. It does not replace the component-level validation receipts or demonstrate one clean end-to-end replay of the complete township.

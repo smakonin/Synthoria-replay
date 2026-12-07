@@ -1,0 +1,36 @@
+{
+  "pilot_directory": "Article/pilot/2026-12-04-households",
+  "files": [
+    {
+      "filename": "whole_cycle.npz",
+      "destination": "inputs/whole_cycle.npz",
+      "sha256": "eb8990b9485e055620d05ade6ce4f8997f9e69ea4f7e5832fca887af89aa1a90",
+      "url": "https://github.com/smakonin/Synthoria-replay/releases/download/tracegan2-replay-v1.0.0/whole_cycle.npz"
+    },
+    {
+      "filename": "fixed_window.npz",
+      "destination": "inputs/fixed_window.npz",
+      "sha256": "9c88cc5af2c938fc04ff4fb46501a11d09cf64f2ae260ab34bc5753e2e061141",
+      "url": "https://github.com/smakonin/Synthoria-replay/releases/download/tracegan2-replay-v1.0.0/fixed_window.npz"
+    },
+    {
+      "filename": "refiner-source.whl",
+      "sha256": "7b805b8de01fa3ebbdb69f7868d8a681dfc9c1e3bb1f9ec057099a4f972d4bc4",
+      "archive_member": "synth_gen_tool/assets/revised-7.npz",
+      "member_sha256": "0985b4b7e100e83d1098d0833c25808cea8365f040c840de6319af87160c66d0",
+      "destination": "inputs/phase_refiner.npz",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/14507914"
+    },
+    {
+      "filename": "freezer-cycles.npz",
+      "destination": "refrigeration/freezer-cycles.npz",
+      "sha256": "94593d53ee96ba65f0b5d9749a7bbbf3d910a04151ee6560577156dd0d7db836",
+      "url": "https://github.com/smakonin/Synthoria-replay/releases/download/freezer-cycles-v1.0.0/freezer-cycles.npz"
+    },
+    {
+      "filename": "new-gan-whole-cycle-seed7.pt",
+      "sha256": "1bfe4624355d7178e3fe522d145cf879573e8c26852ed0a30e4edb00a660b373",
+      "url": "https://github.com/smakonin/Synthoria-replay/releases/download/tracegan2-replay-v1.0.0/new-gan-whole-cycle-seed7.pt"
+    }
+  ]
+}

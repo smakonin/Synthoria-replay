@@ -1,0 +1,62 @@
+PRODUCTION STRATIFIED HOUSEHOLD WATER HEATING AND GAS
+
+The approved release uses the central 40-node stratified model at 2.5-second
+control/integration steps for all 56 households. The eight accepted nominal tank
+sizes are H01/H47: 175 L; H19/H30: 125 L; H09/H28/H39/H49: 150 L. Other capacities and all
+burner ratings remain fixed. Updated frozen records supply each exact capacity
+and UA; this generator does not perform a size-based UA or burner lookup.
+The eight upgraded UAs follow UA_old*(V_new/V_old)^(2/3). Gross burner-to-water
+transfer remains 0.78, with explicit separate tank losses. These are assigned
+synthetic equipment parameters, not measured donor ratings.
+
+Node 00 is bottom; node 39 is top. Cold replacement water enters the bottom and hot
+withdrawal leaves the top. The lowest 20% of volume is the inlet jet mixing zone
+while drawing and the uniform useful-burner-heating zone. Thermostat temperature
+is interpolated at 30% height; restart 55 C / stop 60 C. All nodes start 60 C / off once on
+2015-01-01; states persist across midnight and year boundaries. Cylinder H/D=2.5;
+water conductivity 0.6 W/(m K); total assigned UA is area-weighted over side/endcaps.
+Energy-conserving inversion pooling removes unstable hot-below-cold layers.
+The pilot source files and mixed-model run are preserved unchanged.
+
+Per-minute requested litres are uniformly distributed through 24 substeps. This
+does not reconstruct within-minute fixture ordering. Fixture delivery retains
+volume-weighted mean, minimum substep sample, actual below-target duration,
+material duration below 39.5/29.5 C, and sensible-heat deficit separately. A 1e-9 C
+target tolerance excludes reachable-mixing roundoff. The old NPZ delivery names
+are explicit mean aliases; tank_start/end_C now mean whole-tank means, not an
+outlet or thermostat temperature. The old target-missed array names explicitly
+mean any below-target substep. They are not identical in meaning or count to the
+archived mixed model's start-of-minute flags. A valid finite-flow stratified
+step is controlled by its positivity/Courant bound, not a whole-minute tank
+volume assertion. Source indoor/HVAC histories remain fixed, with no tank heat
+feedback, distribution losses or additional pilot fuel.
+
+Space-heating useful heat and cooking fuel are unchanged native inputs. Gas
+furnace, boiler and fireplace heat are split before the original per-equipment
+HHV fuel conversion. Existing cooking and space-heat event identifiers remain
+unchanged. DHW events use actual 2.5 s burner-state intervals and rated input fuel;
+all event timestamps include milliseconds. Daily/monthly/annual gas is interval
+fuel in GJ, not a volumetric gas meter. Full-rank fuel/end-use identities and
+daily/annual/event integrations must reconcile before release.
+
+Daily 40-node/burner checkpoints (including final endpoint) support independent
+window replay. The preceding operational burner state is recorded before the
+next thermostat evaluation. Full substep burner states are packed little-bit
+order in a separate private NPZ, and the event ledger contains their exact
+on-intervals. No full 40-by-N node-history dump is required.
+
+Code: stratified_gas.py, production_stratified_tank.py,
+production-stratified-thermal.c. Schema: production-stratified-schema.json.
+The promoted C engine's prior 22 pilot fields and full node states are
+bit-identical in the randomized promotion test; added outputs/checkpoints do
+not alter the thermal update. Production outputs still need independent checks.
+
+The architecture is motivated by EnergyPlus 26.2 thermal-tank balances and
+Hoeschele, Weitzel and Backman (2017), Assessment of a Hybrid Retrofit Gas Water Heater,
+section 2.1 / Figure 3 / Table 3, printed pp. 6-7. The gas-tank report supports bottom
+heating/inlet, top outlet and below-mid-height control, but does not calibrate
+Synthoria's geometry, mixing region or sensor. Layer/time-step uncertainty and
+the gross-versus-tested-recovery distinction remain disclosed assumptions.
+
+https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/water-thermal-tanks-includes-water-heaters.html
+https://docs.nlr.gov/docs/fy17osti/64550.pdf#page=16

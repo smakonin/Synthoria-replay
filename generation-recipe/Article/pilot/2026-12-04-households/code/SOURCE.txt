@@ -1,0 +1,2 @@
+Unmodified HLST source files from https://github.com/smakonin/TraceGAN2
+Revision53dfbcca2d743005302154cd6cd8ef4f1aa72b17. Originalsourcehashes are in protocol.json and inputs/bank-audit.json. The separate run_pilot.py adapter provides frozen event requests without editing raw_blocks.
