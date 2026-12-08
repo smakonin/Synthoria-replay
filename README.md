@@ -61,6 +61,8 @@ The software license is available in [LICENSE](LICENSE). Third-party inputs reta
 
 ## Supporting records
 
+The [GeoMet and fuel-price input supplement](geomet/README.md) provides the exact five source files used for weather preparation and the synthetic fuel-price benchmarks.
+
 | Record | Township project source | Purpose |
 |---|---|---|
 | [station-donor-days.csv](provenance/grasshoppers/station-donor-days.csv) | `final_dataset/station-donor-days.csv` | Daily donor mapping. |

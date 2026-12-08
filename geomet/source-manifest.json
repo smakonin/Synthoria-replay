@@ -1,0 +1,240 @@
+{
+  "scope": "Selected source snapshots used by Synthoria. Keep the source credits and applicable terms with each file.",
+  "release_doi": "10.5281/zenodo.24896138",
+  "release_inventory_sha256": "fafd4090ba2d8d979e809a4dc754f3ab13435156386a55512d3ab3df5e245445",
+  "inputs": {
+    "geomet/daily-1141455.json": {
+      "bytes": 1031012,
+      "sha256": "27291980b62a7166a8cbe7d24f84c0dcdbe9189a492512f90df9d117d6ed8e86",
+      "source_id": "WX_ECCC_DAILY_AND_GAUGE",
+      "source_url": "https://api.weather.gc.ca/collections/climate-daily/items?CLIMATE_IDENTIFIER=1141455&datetime=2015-01-01T00%3A00%3A00Z%2F2017-12-31T23%3A59%3A59Z&limit=10000&f=json",
+      "response_date": "Sun, 06 Dec 2026 23:26:49 GMT",
+      "credit": "Environment and Climate Change Canada, Meteorological Service of Canada, MSC GeoMet. Station originator: Co-operative Climate Network.",
+      "licence": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+      "catalogue_licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "transformation": "Castlegar daily records, four BCHPA Dam substitutions and regional rain/snow gauges inform precipitation and watershed timing. Originators, quality flags and unknown values are retained."
+    },
+    "geomet/hourly-1141460-2015-local-year.json": {
+      "bytes": 8755872,
+      "sha256": "43cf6f65261b649808ecc4447c0d9ef943e2b07909d70bc745fa6385542d968a",
+      "source_id": "WX_ECCC_CASTLEGAR_HOURLY",
+      "source_url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1141460&LOCAL_YEAR=2015&limit=10000&f=json",
+      "response_date": "Sun, 06 Dec 2026 23:27:29 GMT",
+      "credit": "Environment and Climate Change Canada, Meteorological Service of Canada, MSC GeoMet. Station originator: NAV CANADA.",
+      "licence": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+      "catalogue_licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "transformation": "Castlegar climate ID 1141460 temperature/wind drive heat, ventilation and PV. December 2014 PV warm-up uses two Warfield replacement hours."
+    },
+    "geomet/hourly-1141460-2016-local-year.json": {
+      "bytes": 8816245,
+      "sha256": "166dbd20bc0554dc6920bbfc56827466e370a45bb1ed8acbf3a4a27ee898c18b",
+      "source_id": "WX_ECCC_CASTLEGAR_HOURLY",
+      "source_url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1141460&LOCAL_YEAR=2016&limit=10000&f=json",
+      "response_date": "Sun, 06 Dec 2026 23:27:29 GMT",
+      "credit": "Environment and Climate Change Canada, Meteorological Service of Canada, MSC GeoMet. Station originator: NAV CANADA.",
+      "licence": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+      "catalogue_licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "transformation": "Castlegar climate ID 1141460 temperature/wind drive heat, ventilation and PV. December 2014 PV warm-up uses two Warfield replacement hours."
+    },
+    "geomet/hourly-1141460-2017-local-year.json": {
+      "bytes": 8790764,
+      "sha256": "88ffad23edf76207f5feeb5da4fc0062f7974048bbb9df0b18d799a518dad0bd",
+      "source_id": "WX_ECCC_CASTLEGAR_HOURLY",
+      "source_url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1141460&LOCAL_YEAR=2017&limit=10000&f=json",
+      "response_date": "Sun, 06 Dec 2026 23:27:29 GMT",
+      "credit": "Environment and Climate Change Canada, Meteorological Service of Canada, MSC GeoMet. Station originator: NAV CANADA.",
+      "licence": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+      "catalogue_licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "transformation": "Castlegar climate ID 1141460 temperature/wind drive heat, ventilation and PV. December 2014 PV warm-up uses two Warfield replacement hours."
+    },
+    "statcan/vancouver-monthly.csv": {
+      "bytes": 772,
+      "sha256": "043b8c5761941ee38a1f97fa0a8d0d7685617e94bd7e97efd269157da2d926d8",
+      "source_id": "STATCAN_MOTOR_FUEL",
+      "source_url": "https://doi.org/10.25318/1810000101-eng",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100001-eng.zip",
+      "acquired_on": "2026-12-06",
+      "upstream_zip_sha256": "c6cb8f7bb77e1ee73dc5ed76d05695deb262d0c23e0cbb6d331ad86dff0d9ff2",
+      "reference_period": "2015-01 through 2017-12",
+      "geography": "Vancouver, British Columbia",
+      "series": {
+        "v735088": "Regular unleaded gasoline at self service filling stations",
+        "v735140": "Diesel fuel at self service filling stations"
+      },
+      "credit": "Source: Statistics Canada, Table 18-10-0001-01, 2015–2017. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada.",
+      "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "transformation": "Selected the two Vancouver price vectors for 36 months and represented them as one row per month. Synthoria generates daily prices from these benchmarks and historical tax adjustments."
+    }
+  },
+  "linked_release_files": {
+    "annual-water.csv": {
+      "path": "final_final/annual-water.csv",
+      "bytes": 356,
+      "sha256": "fbb1baf9d0f67bdefe8480fe2a56b499720d082c387b99c0f872ce309751ab8e",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_DAILY_AND_GAUGE"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "annual-water.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "water.zip",
+          "member": "annual-water.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/water.zip/content"
+        }
+      ]
+    },
+    "ccid-water-operations.csv": {
+      "path": "final_final/ccid-water-operations.csv",
+      "bytes": 94437826,
+      "sha256": "f9fe1fc8d274f70fcad25a06b82a5c1d9d1400fb0f6f7dc9ce494259bc837565",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_DAILY_AND_GAUGE"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "ccid-water-operations.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "water.zip",
+          "member": "ccid-water-operations.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/water.zip/content"
+        }
+      ]
+    },
+    "gasstation-fuel-prices.csv": {
+      "path": "final_final/gasstation-fuel-prices.csv",
+      "bytes": 27159,
+      "sha256": "42bba033e7fee2109a2a47b80df72749e74ac8ea23a60cd1a932798c84cd6cb8",
+      "archive": "zenodo",
+      "sources": [
+        "STATCAN_MOTOR_FUEL"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "gasstation-fuel-prices.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "gasstation.zip",
+          "member": "gasstation-fuel-prices.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/gasstation.zip/content"
+        }
+      ]
+    },
+    "gasstation-fuel-prices.pdf": {
+      "path": "final_final/gasstation-fuel-prices.pdf",
+      "bytes": 104405,
+      "sha256": "1c5272bdac87d040cb9120c8e8ae6c937c9d9e6f6111c8ccdff8afbf2e8d9ace",
+      "archive": "zenodo",
+      "sources": [
+        "STATCAN_MOTOR_FUEL"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "gasstation-fuel-prices.pdf",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "gasstation.zip",
+          "member": "gasstation-fuel-prices.pdf",
+          "url": "https://zenodo.org/api/records/24896138/files/gasstation.zip/content"
+        }
+      ]
+    },
+    "solar-warmup-snowfall.csv": {
+      "path": "final_final/solar-warmup-snowfall.csv",
+      "bytes": 521,
+      "sha256": "0b70ff089b9f7b8a47cb0a6214f2b434def5ae40fc4a755488bb760b4505a47d",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_DAILY_AND_GAUGE"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "solar-warmup-snowfall.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "weather.zip",
+          "member": "solar-warmup-snowfall.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/weather.zip/content"
+        }
+      ]
+    },
+    "solar-warmup-temperature.csv": {
+      "path": "final_final/solar-warmup-temperature.csv",
+      "bytes": 29501,
+      "sha256": "80013b2a1abe2192cc5e4839e9a3f603f9c4f05686b5484c75e6cc25b9b06bff",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_CASTLEGAR_HOURLY"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "solar-warmup-temperature.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "weather.zip",
+          "member": "solar-warmup-temperature.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/weather.zip/content"
+        }
+      ]
+    },
+    "watershed-weather.csv": {
+      "path": "final_final/watershed-weather.csv",
+      "bytes": 64307,
+      "sha256": "924510ad51d19eb02c1988a1e925cf5965a6e143ec091f88fa42b20934280114",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_DAILY_AND_GAUGE"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "watershed-weather.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "weather.zip",
+          "member": "watershed-weather.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/weather.zip/content"
+        }
+      ]
+    },
+    "weather-station.csv": {
+      "path": "final_final/weather-station.csv",
+      "bytes": 122442632,
+      "sha256": "18c83ad86142d33c7a9c65485a3d19d1cc5b621aa16431fc79ab95c5c9cd990d",
+      "archive": "zenodo",
+      "sources": [
+        "WX_ECCC_CASTLEGAR_HOURLY",
+        "WX_ECCC_DAILY_AND_GAUGE"
+      ],
+      "zip_locations": [
+        {
+          "filename": "Synthoria-Full.zip",
+          "member": "weather-station.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/Synthoria-Full.zip/content"
+        },
+        {
+          "filename": "weather.zip",
+          "member": "weather-station.csv",
+          "url": "https://zenodo.org/api/records/24896138/files/weather.zip/content"
+        }
+      ]
+    }
+  }
+}
